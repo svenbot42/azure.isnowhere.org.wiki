@@ -10,7 +10,7 @@ This is how I deleted the old action.
 
 `   
     $repo = "myrepo.isnowhere.org"
-    $org = "myGitUser"
+    $org  = "myGitUser"
 
     $workflow_ids=($(gh api repos/$org/$repo/actions/workflows | jq '.workflows[] | select(.["state"] | contains("disabled_manually")) | .id'))
 
