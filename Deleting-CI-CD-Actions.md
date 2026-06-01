@@ -8,7 +8,8 @@ This is how I deleted the old action.
 1.     run the following powershell script
 1.     delete the yml file for the old action in .github/workflows
 
-`   $repo = "myrepo.isnowhere.org"
+`   
+    $repo = "myrepo.isnowhere.org"
     $org = "myGitUser"
 
     $workflow_ids=($(gh api repos/$org/$repo/actions/workflows | jq '.workflows[] | select(.["state"] | contains("disabled_manually")) | .id'))
